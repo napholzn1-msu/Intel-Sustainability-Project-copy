@@ -610,3 +610,105 @@ body {
     font-size: 0.95rem;
   }
 }
+
+
+/* =============================================
+   SKIP LINK (Accessibility)
+   ============================================= */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  background: var(--intel-blue, #0068b5);
+  color: #fff;
+  padding: 8px 16px;
+  z-index: 10000;
+  font-weight: 600;
+  border-radius: 0 0 4px 0;
+  text-decoration: none;
+  transition: top 0.2s;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* =============================================
+   RTL (Right-to-Left) Layout Support
+   Activated automatically when browser translates
+   to a RTL language (Arabic, Hebrew, Farsi, etc.)
+   ============================================= */
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Flip flex row direction */
+[dir="rtl"] .row,
+[dir="rtl"] .d-flex:not(.flex-column) {
+  flex-direction: row-reverse;
+}
+
+/* Timeline track - flip the border from left to right */
+[dir="rtl"] .milestone-card {
+  border-left: none;
+  border-right: 4px solid var(--intel-blue, #0068b5);
+}
+
+/* Milestone details text alignment */
+[dir="rtl"] .milestone-details {
+  text-align: right;
+}
+
+/* Hero section text */
+[dir="rtl"] .hero-title,
+[dir="rtl"] .hero-subtitle,
+[dir="rtl"] .section-title,
+[dir="rtl"] .section-subtitle {
+  text-align: center; /* keep centered in hero */
+}
+
+/* Flip margin/padding for inline elements */
+[dir="rtl"] .milestone-year {
+  text-align: right;
+}
+
+/* Timeline connector line position */
+[dir="rtl"] .timeline-track::before {
+  left: auto;
+  right: 50%;
+  transform: translateX(50%);
+}
+
+/* Milestone dot position */
+[dir="rtl"] .milestone::before {
+  left: auto;
+  right: 50%;
+  transform: translateX(50%);
+}
+
+/* Accordion / collapse - text align */
+[dir="rtl"] .accordion-button {
+  text-align: right;
+}
+
+[dir="rtl"] .accordion-button::after {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+/* Footer */
+[dir="rtl"] .footer .list-inline {
+  padding-right: 0;
+}
+
+/* Navbar / header nav links */
+[dir="rtl"] .navbar-nav {
+  flex-direction: row-reverse;
+}
+
+/* Form elements */
+[dir="rtl"] input,
+[dir="rtl"] textarea,
+[dir="rtl"] select {
+  text-align: right;
+}

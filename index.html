@@ -1,15 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel Sustainability Timeline</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Hero Section -->
-  <header class="hero">
+  <main id="main-content"><!-- Hero Section -->
+  <header class="hero" role="banner">
     <div class="hero-content">
       <div class="intel-logo">
         <svg viewBox="0 0 90 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
@@ -22,7 +24,7 @@
         Intel's journey toward a more responsible, inclusive, and enabling world —
         one milestone at a time.
       </p>
-      <a href="#timeline" class="cta-button">Explore the Timeline</a>
+      <nav aria-label="Page sections"><a href="#timeline" class="cta-button">Explore the Timeline</a></nav>
     </div>
     <div class="hero-overlay"></div>
   </header>
@@ -37,6 +39,50 @@
         electricity, Intel is committed to driving meaningful change in our world.
         <strong>Hover over each milestone card to learn more.</strong>
       </p>
+    </div>
+  </section>
+
+  <section class="container py-5">
+    <h2 class="section-title">RISE Focus Areas</h2>
+    <p class="section-subtitle">Tap to expand each pillar and discover the outcomes driving Intel’s sustainability roadmap.</p>
+
+    <div class="accordion accordion-flush" id="riseAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="flush-headingOne">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+            Responsible Operations
+          </button>
+        </h2>
+        <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#riseAccordion">
+          <div class="accordion-body">
+            Intel continues to reduce emissions, increase energy efficiency, and support safe chemical management across its global manufacturing and data center operations.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="flush-headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+            Inclusive Growth
+          </button>
+        </h2>
+        <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#riseAccordion">
+          <div class="accordion-body">
+            Programs that expand access to technology, build diverse talent pipelines, and support communities help Intel create an inclusive innovation ecosystem.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="flush-headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+            Sustainable Innovation
+          </button>
+        </h2>
+        <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#riseAccordion">
+          <div class="accordion-body">
+            Investing in renewable energy, water stewardship, and circular manufacturing helps Intel design products and processes with sustainability built in.
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -265,6 +311,37 @@
     </div><!-- end .timeline-wrapper -->
   </section>
 
+  <section class="container py-5">
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h3 class="card-title">Sustainability Focus</h3>
+            <p class="card-text">Highlight Intel’s sustainable operations, renewable energy progress, and long-term climate goals in a compact, easy-to-read card.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h3 class="card-title">Community Impact</h3>
+            <p class="card-text">Showcase community programs, diversity and inclusion efforts, and how Intel supports education and equity around the world.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h3 class="card-title">Future Innovation</h3>
+            <p class="card-text">Describe upcoming goals, future innovation themes, and how sustainability continues to shape Intel’s technology roadmap.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Stats Section -->
   <section class="stats">
     <div class="stats-inner">
@@ -333,11 +410,89 @@
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <p>&copy; 2024 Intel Corporation. All rights reserved.</p>
-    <p class="footer-sub">Committed to a more sustainable world.</p>
+  <section class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10 col-lg-8">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body">
+            <h2 class="section-title">Subscribe to the Sustainability Newsletter</h2>
+            <p class="mb-4">Receive Intel sustainability updates, progress stories, and climate action news directly in your inbox.</p>
+
+            <form class="row g-3 align-items-end">
+              <div class="col-12 col-md-6">
+                <label for="newsletterEmail" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="newsletterEmail" placeholder="name@example.com" required>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="newsletterName" class="form-label">Name</label>
+                <input type="text" class="form-control" id="newsletterName" placeholder="Your name">
+              </div>
+
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="" id="newsletterConsent">
+                  <label class="form-check-label" for="newsletterConsent">
+                    I agree to receive sustainability news and updates from Intel.
+                  </label>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary btn-lg">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+    <!-- Footer -->
+  <footer class="footer bg-dark text-white py-4">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 mb-3 mb-md-0">
+          <p class="mb-1">&copy; 2024 Intel Corporation. All rights reserved.</p>
+          <p class="mb-0 small opacity-75">Committed to a more sustainable world.</p>
+        </div>
+        <div class="col-12 col-md-6 text-md-end">
+          <ul class="list-inline mb-0">
+            <li class="list-inline-item"><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+            <li class="list-inline-item"><a href="#" class="text-white text-decoration-none">Terms of Use</a></li>
+            <li class="list-inline-item"><a href="#" class="text-white text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </footer>
 
-</body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      // RTL layout support: detect browser translation and switch dir attribute
+      (function () {
+        var RTL_LANGS = ['ar','he','fa','ur','yi','dv','ha','ku','ps','sd','ug'];
+        function isRTL(lang) {
+          if (!lang) return false;
+          var base = lang.split('-')[0].toLowerCase();
+          return RTL_LANGS.indexOf(base) !== -1;
+        }
+        function applyDir() {
+          var lang = document.documentElement.lang || navigator.language || '';
+          var dir = isRTL(lang) ? 'rtl' : 'ltr';
+          document.documentElement.setAttribute('dir', dir);
+        }
+        applyDir();
+        // Watch for lang attribute changes (browser translation changes it)
+        var observer = new MutationObserver(function(mutations) {
+          mutations.forEach(function(m) {
+            if (m.attributeName === 'lang') applyDir();
+          });
+        });
+        observer.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+      })();
+    </script>
+  </body>
 </html>
